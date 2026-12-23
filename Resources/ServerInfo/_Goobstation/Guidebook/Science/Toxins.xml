@@ -45,7 +45,7 @@ The [color=#a4885c]Tachyon-Doppler Research Array[/color] is the alibi that turn
 
 While powered, the doppler array will detect any explosions within [color=orange][protodata="ResearchDopplerArray" comp="DopplerArray" member="MaxDistance"/] tiles[/color] of it, with a small cooldown between detections. Detected explosions are recorded in the doppler array, recording when and where the epicenter was, and both the [color=orange]theoretical[/color], uncapped radius of the explosion, and the [color=orange]actual[/color], capped radius. You can view these records in the doppler array's GUI.
 
-The doppler array will annouce aloud any detected explosions, you can use a nearby intercom to broadcast the annoucement over the radio which may quell any concerns the crew might have when a the sound of research bomb echoes through the station.
+The doppler array will annouce aloud any detected explosions, you can use a nearby intercom to broadcast the annoucement over the radio which may quell any concerns the crew might have when the sound of a research bomb echoes through the station.
 
 The doppler array will pay out [color=#c96dbf]research points[/color] and [color=cyan]spesos[/color] for detected bombs with a [bold]theoretical radius[/bold] exceeding [color=orange][protodata="ResearchDopplerArray" comp="DopplerArray" member="PayoutRequiredRadius"/] tiles[/color] while connected to a [textlink="server" link="Science"].
 
