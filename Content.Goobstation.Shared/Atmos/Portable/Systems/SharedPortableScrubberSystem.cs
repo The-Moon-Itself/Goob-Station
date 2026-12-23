@@ -7,13 +7,13 @@ using Content.Shared.Database;
 
 namespace Content.Goobstation.Shared.Atmos.Portable;
 
-public abstract class SharedPortableScrubberSystem : EntitySystem
+public abstract partial class SharedPortableScrubberSystem : EntitySystem
 {
-    [Dependency] protected readonly ItemSlotsSystem Slots = default!;
-    [Dependency] protected readonly SharedUserInterfaceSystem UI = default!;
-    [Dependency] protected readonly SharedPowerReceiverSystem Power = default!;
-    [Dependency] protected readonly SharedAppearanceSystem Appearance = default!;
-    [Dependency] protected readonly ISharedAdminLogManager AdminLogger = default!;
+    [Dependency] protected ItemSlotsSystem Slots = default!;
+    [Dependency] protected SharedUserInterfaceSystem UI = default!;
+    [Dependency] protected SharedPowerReceiverSystem Power = default!;
+    [Dependency] protected SharedAppearanceSystem Appearance = default!;
+    [Dependency] protected ISharedAdminLogManager AdminLogger = default!;
     public override void Initialize()
     {
         base.Initialize();

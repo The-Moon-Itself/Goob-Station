@@ -4,9 +4,9 @@ using Robust.Client.GameObjects;
 
 namespace Content.Goobstation.Client.DopplerArray;
 
-public sealed class DopplerArraySystem : SharedDopplerArraySystem
+public sealed partial class DopplerArraySystem : SharedDopplerArraySystem
 {
-    [Dependency] private readonly UserInterfaceSystem _ui = default!;
+    [Dependency] private UserInterfaceSystem _ui = default!;
 
     public override void Initialize()
     {

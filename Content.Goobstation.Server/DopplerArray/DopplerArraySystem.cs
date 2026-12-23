@@ -13,19 +13,19 @@ using Robust.Shared.Timing;
 using Content.Goobstation.Shared.Explosion;
 namespace Content.Goobstation.Server.DopplerArray
 {
-    public sealed class DopplerArraySystem : SharedDopplerArraySystem
+    public sealed partial class DopplerArraySystem : SharedDopplerArraySystem
     {
-        [Dependency] private readonly CargoSystem _cargo = default!;
-        [Dependency] private readonly SharedChatSystem _chatSystem = default!;
-        [Dependency] private readonly EntityLookupSystem _entityLookupSystem = default!;
-        [Dependency] private readonly IEntityManager _entManager = default!;
-        [Dependency] private readonly ExplosionSystem _explosion = default!;
-        [Dependency] private readonly SharedGameTicker _gameTicker = default!;
-        [Dependency] private readonly IGameTiming _gameTiming = default!;
-        [Dependency] private readonly PowerReceiverSystem _power = default!;
-        [Dependency] private readonly ResearchSystem _research = default!;
-        [Dependency] private readonly StationSystem _station = default!;
-        [Dependency] private readonly SharedTransformSystem _transform = default!;
+        [Dependency] private CargoSystem _cargo = default!;
+        [Dependency] private SharedChatSystem _chatSystem = default!;
+        [Dependency] private EntityLookupSystem _entityLookupSystem = default!;
+        [Dependency] private IEntityManager _entManager = default!;
+        [Dependency] private ExplosionSystem _explosion = default!;
+        [Dependency] private SharedGameTicker _gameTicker = default!;
+        [Dependency] private IGameTiming _gameTiming = default!;
+        [Dependency] private PowerReceiverSystem _power = default!;
+        [Dependency] private ResearchSystem _research = default!;
+        [Dependency] private StationSystem _station = default!;
+        [Dependency] private SharedTransformSystem _transform = default!;
 
         // The budget of whatever client CC is selling bomb recipes to.
         // Should only be set at round start.

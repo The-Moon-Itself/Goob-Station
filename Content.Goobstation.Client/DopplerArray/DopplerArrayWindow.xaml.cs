@@ -8,7 +8,7 @@ namespace Content.Goobstation.Client.DopplerArray;
 [GenerateTypedNameReferences]
 public sealed partial class DopplerArrayWindow : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
+    [Dependency] private IEntityManager _entManager = default!;
     private uint? _index;
     public Action<uint>? OnDeleteHistory;
     public Action? OnServerButtonPressed;

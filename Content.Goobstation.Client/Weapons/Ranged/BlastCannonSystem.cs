@@ -5,9 +5,9 @@ using Robust.Client.GameObjects;
 
 namespace Content.Goobstation.Client.Weapons.Ranged;
 
-public sealed class BlastCannonSystem : SharedBlastCannonSystem
+public sealed partial class BlastCannonSystem : SharedBlastCannonSystem
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     protected override void UpdateAppearance(Entity<BlastCannonComponent> ent)
     {

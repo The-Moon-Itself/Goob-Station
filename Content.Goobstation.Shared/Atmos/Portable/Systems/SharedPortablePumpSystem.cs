@@ -9,13 +9,13 @@ using Content.Goobstation.Shared.Atmos.Visuals;
 
 namespace Content.Goobstation.Shared.Atmos.Portable.Systems;
 
-public abstract class SharedPortablePumpSystem : EntitySystem
+public abstract partial class SharedPortablePumpSystem : EntitySystem
 {
-    [Dependency] protected readonly ItemSlotsSystem Slots = default!;
-    [Dependency] protected readonly SharedUserInterfaceSystem UI = default!;
-    [Dependency] protected readonly SharedPowerReceiverSystem Power = default!;
-    [Dependency] protected readonly SharedAppearanceSystem Appearance = default!;
-    [Dependency] protected readonly ISharedAdminLogManager AdminLogger = default!;
+    [Dependency] protected ItemSlotsSystem Slots = default!;
+    [Dependency] protected SharedUserInterfaceSystem UI = default!;
+    [Dependency] protected SharedPowerReceiverSystem Power = default!;
+    [Dependency] protected SharedAppearanceSystem Appearance = default!;
+    [Dependency] protected ISharedAdminLogManager AdminLogger = default!;
     public override void Initialize()
     {
         base.Initialize();

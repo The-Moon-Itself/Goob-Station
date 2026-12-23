@@ -6,9 +6,9 @@ namespace Content.Goobstation.Client.Atmos.Visualizers;
 /// <summary>
 /// Controls client-side visuals for portable pumps.
 /// </summary>
-public sealed class PortablePumpSystem : VisualizerSystem<PortablePumpVisualsComponent>
+public sealed partial class PortablePumpSystem : VisualizerSystem<PortablePumpVisualsComponent>
 {
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     protected override void OnAppearanceChange(EntityUid uid, PortablePumpVisualsComponent component, ref AppearanceChangeEvent args)
     {

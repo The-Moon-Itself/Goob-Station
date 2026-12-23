@@ -3,11 +3,11 @@ using Robust.Client.GameObjects;
 
 namespace Content.Goobstation.Client.TransferValve;
 
-public sealed class TransferValveSystem : EntitySystem
+public sealed partial class TransferValveSystem : EntitySystem
 {
-    [Dependency] private readonly AppearanceSystem _appearance = default!;
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private AppearanceSystem _appearance = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

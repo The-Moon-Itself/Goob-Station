@@ -12,9 +12,9 @@ using Robust.Shared.Containers;
 
 namespace Content.Goobstation.Server.Weapons.Ranged;
 
-public sealed class BlastCannonSystem : SharedBlastCannonSystem
+public sealed partial class BlastCannonSystem : SharedBlastCannonSystem
 {
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
 
     public override void Initialize()
     {

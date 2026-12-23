@@ -5,10 +5,10 @@ using Robust.Client.GameObjects;
 
 namespace Content.Goobstation.Client.MassDriver;
 
-public sealed class MassDriverVisualizerSystem : VisualizerSystem<MassDriverVisualsComponent>
+public sealed partial class MassDriverVisualizerSystem : VisualizerSystem<MassDriverVisualsComponent>
 {
-    [Dependency] private readonly AnimationPlayerSystem _animation = default!;
-    [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private AnimationPlayerSystem _animation = default!;
+    [Dependency] private SpriteSystem _sprite = default!;
 
     public override void Initialize()
     {

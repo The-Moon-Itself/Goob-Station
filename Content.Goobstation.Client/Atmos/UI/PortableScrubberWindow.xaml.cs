@@ -16,8 +16,8 @@ namespace Content.Goobstation.Client.Atmos.UI;
 [GenerateTypedNameReferences]
 public sealed partial class PortableScrubberWindow : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
     public Action<Gas>? ScrubberFilterGasChanged;
     public bool Active;
     public HashSet<Gas>? FilterGases = new();

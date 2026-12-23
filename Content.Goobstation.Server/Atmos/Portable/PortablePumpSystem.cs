@@ -20,15 +20,15 @@ using Content.Goobstation.Shared.Atmos.Visuals;
 
 namespace Content.Goobstation.Server.Atmos.Portable;
 
-public sealed class PortablePumpSystem : SharedPortablePumpSystem
+public sealed partial class PortablePumpSystem : SharedPortablePumpSystem
 {
-    [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
-    [Dependency] private readonly GasCanisterSystem _canisterSystem = default!;
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly GasPortableSystem _gasPortableSystem = default!;
-    [Dependency] private readonly NodeContainerSystem _nodeContainer = default!;
-    [Dependency] private readonly PowerReceiverSystem _power = default!;
-    [Dependency] private readonly TransformSystem _transformSystem = default!;
+    [Dependency] private AtmosphereSystem _atmosphereSystem = default!;
+    [Dependency] private GasCanisterSystem _canisterSystem = default!;
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private GasPortableSystem _gasPortableSystem = default!;
+    [Dependency] private NodeContainerSystem _nodeContainer = default!;
+    [Dependency] private PowerReceiverSystem _power = default!;
+    [Dependency] private TransformSystem _transformSystem = default!;
     public override void Initialize()
     {
         base.Initialize();
